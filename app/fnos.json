@@ -1,12 +1,12 @@
 {
   "repo": "luodaoyi/TAD6S4N10G-fnos",
-  "tag": "v1.0.3",
-  "published": "2026-11-19T12:35:31Z",
-  "generated": "2026-11-29T07:32:50Z",
+  "tag": "v1.0.5",
+  "published": "2026-11-29T13:36:57Z",
+  "generated": "2026-11-29T20:35:23Z",
   "files": [
-    "tad-module-v1.0.3.fpk"
+    "tad-module-v1.0.5.fpk"
   ],
   "sizes": {
-    "tad-module-v1.0.3.fpk": 6031093
+    "tad-module-v1.0.5.fpk": 6035636
   }
 }
